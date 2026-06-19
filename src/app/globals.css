@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+html, body {
+  background: #0E1116;
+  color: #E8EAED;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ambient page gradient — quiet, Linear/Perplexity-style depth. */
+body {
+  background-image:
+    radial-gradient(60rem 40rem at 80% -10%, rgba(37,99,235,0.10), transparent 60%),
+    radial-gradient(50rem 30rem at -10% 10%, rgba(37,99,235,0.06), transparent 55%);
+  background-attachment: fixed;
+}
+
+/* Glass surface utility. */
+.glass {
+  background: rgba(255,255,255,0.035);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.glass-strong {
+  background: rgba(22,27,34,0.6);
+  border: 1px solid rgba(255,255,255,0.10);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 99px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
