@@ -60,7 +60,7 @@ src/
   ("Read these yourself")**, **pros & cons**, **executive summary** (30s / 2min /
   full), **regret check**.
 - **Dashboard** — documents analyzed, average trust score, high-risk count,
-  recent analyses, search.
+  recent analyses,search.
 - **Reports** — PDF export (server-rendered), JSON export, shareable links.
 
 ## Setup
